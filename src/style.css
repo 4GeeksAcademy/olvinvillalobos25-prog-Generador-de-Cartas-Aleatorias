@@ -1,5 +1,43 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+body {
+  background: green;
+}
+
+.card {
+  width: 250px;
+  height: 350px;
+  background: white;
+  border-radius: 15px;
+  margin-top: 50px;
+  position: relative;
+}
+
+.palo {
+  font-size: 60px;
+  position: absolute;
+}
+
+.arriba {
+  top: 10px;
+  left: 15px;
+}
+
+.abajo {
+  bottom: 10px;
+  right: 15px;
+  transform: rotate(180deg);
+}
+
+.numero {
+  font-size: 80px;
+  line-height: 350px;
+}
+
+.rojo {
+  color: red;
+}
+
+.negro {
+  color: black;
 }
